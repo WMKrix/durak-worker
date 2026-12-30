@@ -1,2 +1,0 @@
-# durak-worker
-durak-worker
