@@ -91,6 +91,6 @@ export default {
       return roomObject.fetch(request);
     }
 
-    return new Response("Сервер игры в Дурака (Durable Objects) работает!", { headers: corsHeaders });
+    return new Response("Сервер игры работает!", { headers: corsHeaders });
   },
 };
