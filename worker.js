@@ -94,3 +94,4 @@ export default {
     return new Response("Сервер игры в Дурака (Durable Objects) работает!", { headers: corsHeaders });
   },
 };
+
